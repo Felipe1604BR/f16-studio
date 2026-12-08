@@ -1,9 +1,7 @@
 # F16 Studio
 
-<img width="2164" height="1378" alt="image" src="https://github.com/user-attachments/assets/6cf85c1b-9a2f-4b03-b8fb-46f616f9b981" />
-
-
 🇧🇷 Português
+<img width="2164" height="1378" alt="image" src="https://github.com/user-attachments/assets/6cf85c1b-9a2f-4b03-b8fb-46f616f9b981" />
 
 F16 Studio é um programa gratuito para Windows que transforma vídeos horizontais (lives, gameplays, streams com webcam) em vídeos verticais 9:16 prontos para Reels, TikTok e YouTube Shorts, e também exporta em horizontal.
 
@@ -36,6 +34,7 @@ Créditos
 Criado por Felipe1604BR, com o uso do Claude (Anthropic). Usa FFmpeg, faster-whisper, yt-dlp e outras bibliotecas de código aberto (veja “Créditos e licenças” no programa).
 
 🇺🇸 English
+<img width="2163" height="1387" alt="image" src="https://github.com/user-attachments/assets/c9a24386-7305-4832-98ce-e563aa77e6ae" />
 
 F16 Studio is a free Windows app that turns horizontal videos (livestreams, gameplay, webcam streams) into vertical 9:16 videos ready for Reels, TikTok and YouTube Shorts. It can also export horizontal videos.
 

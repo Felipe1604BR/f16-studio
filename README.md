@@ -1,4 +1,8 @@
 # F16 Studio
+
+<img width="2164" height="1378" alt="image" src="https://github.com/user-attachments/assets/6cf85c1b-9a2f-4b03-b8fb-46f616f9b981" />
+
+
 🇧🇷 Português
 
 F16 Studio é um programa gratuito para Windows que transforma vídeos horizontais (lives, gameplays, streams com webcam) em vídeos verticais 9:16 prontos para Reels, TikTok e YouTube Shorts, e também exporta em horizontal.
